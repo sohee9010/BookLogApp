@@ -3,7 +3,7 @@
 읽고 싶은 책, 읽는 중인 책, 다 읽은 책을 한곳에 모아 관리하는 안드로이드 독서 기록 앱입니다.
 
 - 개발 기간: 2025.11
-- 개인 프로젝트 (1인 개발)
+- 대학 수업 과제 (1인 개발)
 - 사용 기술: Kotlin, Fragment, ViewPager2, RecyclerView(ListAdapter·DiffUtil), Coil, Material Components
 
 ## 만든 이유
